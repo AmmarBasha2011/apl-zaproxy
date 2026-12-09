@@ -1,20 +1,20 @@
 {
-  "name": "zaproxy",
-  "package": "zaproxy",
-  "version": "1.0.0",
-  "title": "مكتبة zaproxy — مكتبة zapv2 للغة APL للغة APL",
-  "description": "مكتبة zapv2 للغة APL. كلمات عربية للغة APL تلف حزمة zapv2.",
-  "entry": "zaproxy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zaproxy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zaproxy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zaproxy"
+ "name": "zaproxy",
+ "package": "zaproxy",
+ "version": "1.0.0",
+ "title": "مكتبة zaproxy للغة APL",
+ "description": "مكتبة zapv2 للغة APL. كلمات عربية للغة APL تلف حزمة zapv2.",
+ "entry": "zaproxy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zaproxy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zaproxy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zaproxy"
 }
